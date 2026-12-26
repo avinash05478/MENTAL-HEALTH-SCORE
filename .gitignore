@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+node_modules/
+dist/
+.env
+.ipynb_checkpoints/
+new_mental_health_model.pkl
